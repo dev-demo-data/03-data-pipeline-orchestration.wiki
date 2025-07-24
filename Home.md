@@ -494,23 +494,3 @@ isort src/
 2. **コミットメッセージ**: 簡潔で説明的なメッセージ
 3. **テスト**: 新機能には必ずテストを追加
 4. **ドキュメント**: 機能変更時はドキュメントも更新
-
-### 課題報告
-
-バグ報告や機能要望は[[GitHub Issues](https://github.com/your-org/data-pipeline-orchestration/issues)](https://github.com/your-org/data-pipeline-orchestration/issues)でお願いします。
-
-**バグ報告テンプレート**:
-- 現象の詳細
-- 再現手順
-- 期待される動作
-- 環境情報（OS、Pythonバージョン等）
-
-## ライセンス
-
-MIT License - 詳細は[[LICENSE](https://claude.ai/chat/LICENSE)](LICENSE)ファイルを参照してください。
-
-## サポート
-
-- **ドキュメント**: [[公式ドキュメント](https://docs.example.com/)](https://docs.example.com)
-- **コミュニティ**: [[Slack](https://join.slack.com/pipeline-community)](https://join.slack.com/pipeline-community)
-- **メール**: support@example.com
